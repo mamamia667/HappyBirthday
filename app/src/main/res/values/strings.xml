@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Happy Birthday</string>
+    <string name="HappBirthdayText">Happy Birthday Sam</string>
+    <string name="Destinataire">From Emma</string>
+    <string name="From">From Emma</string>
+    <string name="HappyBirthdayTag">Happy Birthday Sam!</string>
+</resources>

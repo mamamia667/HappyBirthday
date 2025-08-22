@@ -85,11 +85,9 @@ fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier) 
         Image(
             painter = image,
             contentDescription = null,
-            //met du texte qui va permerttre de mettre l'app talback qui va faire parler l'app (on doit télécharger)
             contentScale = ContentScale.Crop,
-            //permet de forcer l'image sur tout l'étendu de l'écran
             alpha = 0.6F
-            //opacité
+
         )
         GreetingText(
             message = message,
@@ -112,10 +110,3 @@ fun GreetingPreview() {
     }
 }
 
-/*@Preview(showBackground = true)
-@Composable
-fun HappyBirthdayPreview() {
-    HappyBirthdayTheme {
-        GreetingImage("Happy Birthday Sam","From Emma")
-    }
-}*/
